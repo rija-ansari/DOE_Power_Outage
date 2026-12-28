@@ -1,0 +1,85 @@
+{
+  "version": "v2",
+  "trained_at": "2026-12-28 13:21 UTC",
+  "main_model": "Logistic regression",
+  "cutoff": 0.5,
+  "features": [
+    "month",
+    "hour",
+    "is_weekend",
+    "primary_state",
+    "Event Type"
+  ],
+  "data_hash": "b0b7538bdae0",
+  "packages": {
+    "pandas": "2.2.3",
+    "numpy": "2.2.6",
+    "scikit-learn": "1.6.1",
+    "xgboost": "3.5.0"
+  },
+  "train_rows": 842,
+  "train_major": 236,
+  "test_rows": 238,
+  "test_major": 63,
+  "validation_pr_auc": {
+    "Logistic regression": 0.8690631965228963,
+    "XGBoost": 0.8843528668667573
+  },
+  "settings": {
+    "Logistic regression": {},
+    "XGBoost": {
+      "model__max_depth": 3,
+      "model__min_child_weight": 1,
+      "model__n_estimators": 100
+    }
+  },
+  "results": {
+    "Always not major": {
+      "pr_auc": 0.2647058823529412,
+      "roc_auc": 0.5,
+      "precision": 0.0,
+      "recall": 0.0,
+      "recall_at_90_precision": 0.0,
+      "caught": 0,
+      "missed": 63,
+      "false_alarms": 0
+    },
+    "Weather means major": {
+      "pr_auc": 0.8223187580116792,
+      "roc_auc": 0.9142857142857144,
+      "precision": 0.9152542372881356,
+      "recall": 0.8571428571428571,
+      "recall_at_90_precision": 0.8571428571428571,
+      "caught": 54,
+      "missed": 9,
+      "false_alarms": 5
+    },
+    "Logistic regression": {
+      "pr_auc": 0.8711298698161304,
+      "roc_auc": 0.9135600907029479,
+      "precision": 0.9152542372881356,
+      "recall": 0.8571428571428571,
+      "recall_at_90_precision": 0.873015873015873,
+      "caught": 54,
+      "missed": 9,
+      "false_alarms": 5
+    },
+    "XGBoost": {
+      "pr_auc": 0.8445235139754595,
+      "roc_auc": 0.9135600907029477,
+      "precision": 0.9152542372881356,
+      "recall": 0.8571428571428571,
+      "recall_at_90_precision": 0.8888888888888888,
+      "caught": 54,
+      "missed": 9,
+      "false_alarms": 5
+    }
+  },
+  "warnings": [
+    "Start date is blank (dropped): 32",
+    "Customer count is above 10,000,000 (kept): 1",
+    "Customer count is unknown (dropped, not treated as zero): 640",
+    "No state found in the area: 38",
+    "Exact repeat of an earlier row (dropped): 68"
+  ]
+}
